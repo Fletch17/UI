@@ -269,6 +269,7 @@ GameObject:
   - component: {fileID: 39346978}
   - component: {fileID: 39346977}
   - component: {fileID: 39346980}
+  - component: {fileID: 39346981}
   m_Layer: 5
   m_Name: FirstButton
   m_TagString: Untagged
@@ -339,19 +340,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 39346978}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 39346980}
-        m_TargetAssemblyTypeName: UnityEngine.AudioSource, UnityEngine
-        m_MethodName: Play
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!114 &39346978
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -486,6 +475,18 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &39346981
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 39346975}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0d57c9fd713bd4d49bb952f568e06e52, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &87097556
 GameObject:
   m_ObjectHideFlags: 0
@@ -630,6 +631,7 @@ GameObject:
   m_Component:
   - component: {fileID: 122050261}
   - component: {fileID: 122050262}
+  - component: {fileID: 122050263}
   m_Layer: 5
   m_Name: ButtonsVolume
   m_TagString: Untagged
@@ -708,19 +710,20 @@ MonoBehaviour:
   m_Value: 1
   m_OnValueChanged:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 781172718}
-        m_TargetAssemblyTypeName: SettingsWindow, Assembly-CSharp
-        m_MethodName: ChangeButtonsVolume
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
+--- !u!114 &122050263
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 122050260}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 30a2e6ccb9ce5d14d95703cf21bf0256, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _masterMixerGroup: {fileID: -6428564483913370177, guid: 16533c4ece7b62d41bae8066fe57a2a3, type: 2}
 --- !u!1 &176470871
 GameObject:
   m_ObjectHideFlags: 0
@@ -734,6 +737,7 @@ GameObject:
   - component: {fileID: 176470874}
   - component: {fileID: 176470873}
   - component: {fileID: 176470876}
+  - component: {fileID: 176470877}
   m_Layer: 5
   m_Name: SecondButton
   m_TagString: Untagged
@@ -804,19 +808,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 176470874}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 176470876}
-        m_TargetAssemblyTypeName: UnityEngine.AudioSource, UnityEngine
-        m_MethodName: Play
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!114 &176470874
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -951,6 +943,18 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &176470877
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 176470871}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0d57c9fd713bd4d49bb952f568e06e52, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &196863819
 GameObject:
   m_ObjectHideFlags: 0
@@ -1698,6 +1702,7 @@ GameObject:
   - component: {fileID: 653853974}
   - component: {fileID: 653853973}
   - component: {fileID: 653853976}
+  - component: {fileID: 653853977}
   m_Layer: 5
   m_Name: ThirdButton
   m_TagString: Untagged
@@ -1915,6 +1920,18 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &653853977
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 653853971}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0d57c9fd713bd4d49bb952f568e06e52, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &712338912
 GameObject:
   m_ObjectHideFlags: 0
@@ -2006,7 +2023,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 781172717}
-  - component: {fileID: 781172718}
   m_Layer: 5
   m_Name: SettingsWindow
   m_TagString: Untagged
@@ -2034,23 +2050,6 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &781172718
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 781172716}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0d57c9fd713bd4d49bb952f568e06e52, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  _masterMixer: {fileID: 24300002, guid: 16533c4ece7b62d41bae8066fe57a2a3, type: 2}
-  _volumeSliders:
-  - {fileID: 1170240863}
-  - {fileID: 122050262}
-  - {fileID: 1700893756}
 --- !u!1 &840117072
 GameObject:
   m_ObjectHideFlags: 0
@@ -2265,6 +2264,7 @@ GameObject:
   - component: {fileID: 958126476}
   - component: {fileID: 958126475}
   - component: {fileID: 958126474}
+  - component: {fileID: 958126477}
   m_Layer: 5
   m_Name: SoundButton
   m_TagString: Untagged
@@ -2335,19 +2335,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 958126475}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 781172718}
-        m_TargetAssemblyTypeName: SettingsWindow, Assembly-CSharp
-        m_MethodName: SwitchVolume
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!114 &958126475
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2386,6 +2374,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 958126472}
   m_CullTransparentMesh: 1
+--- !u!114 &958126477
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 958126472}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 059a1c7d5fe38f541850d42e9fc7db52, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _volumeSliders:
+  - {fileID: 1170240863}
+  - {fileID: 122050262}
+  - {fileID: 1700893756}
 --- !u!1 &1118677036
 GameObject:
   m_ObjectHideFlags: 0
@@ -2507,6 +2511,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1170240862}
   - component: {fileID: 1170240863}
+  - component: {fileID: 1170240864}
   m_Layer: 5
   m_Name: OverallVolume
   m_TagString: Untagged
@@ -2585,19 +2590,20 @@ MonoBehaviour:
   m_Value: 1
   m_OnValueChanged:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 781172718}
-        m_TargetAssemblyTypeName: SettingsWindow, Assembly-CSharp
-        m_MethodName: ChangeOverallVolume
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
+--- !u!114 &1170240864
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1170240861}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 30a2e6ccb9ce5d14d95703cf21bf0256, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _masterMixerGroup: {fileID: 24300002, guid: 16533c4ece7b62d41bae8066fe57a2a3, type: 2}
 --- !u!1 &1539413231
 GameObject:
   m_ObjectHideFlags: 0
@@ -2742,6 +2748,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1700893755}
   - component: {fileID: 1700893756}
+  - component: {fileID: 1700893757}
   m_Layer: 5
   m_Name: BackgroundMusicVolume
   m_TagString: Untagged
@@ -2820,19 +2827,20 @@ MonoBehaviour:
   m_Value: 1
   m_OnValueChanged:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 781172718}
-        m_TargetAssemblyTypeName: SettingsWindow, Assembly-CSharp
-        m_MethodName: ChangeBackgroundVolume
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
+--- !u!114 &1700893757
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1700893754}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 30a2e6ccb9ce5d14d95703cf21bf0256, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _masterMixerGroup: {fileID: -1177530949379838784, guid: 16533c4ece7b62d41bae8066fe57a2a3, type: 2}
 --- !u!1 &1802668441
 GameObject:
   m_ObjectHideFlags: 0

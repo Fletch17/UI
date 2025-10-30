@@ -69,11 +69,11 @@ AudioMixerController:
   m_UpdateMode: 0
   m_ExposedParameters:
   - guid: 00ca6adb7c38d6042998b7b95fe6746d
-    name: BackgroundVolume
+    name: Background
   - guid: 955517580e1eda34cacd6beabad351e7
-    name: ButtonsVolume
+    name: Buttons
   - guid: e025f84ab77edd245a28274af9bb9c08
-    name: OverallVolume
+    name: Master
   m_AudioMixerGroupViews:
   - guids:
     - 0a8a7363a0acb4148b5e7dc1a975085d
